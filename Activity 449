@@ -1,0 +1,5 @@
+try:
+    number = int(input("Please Enter A number  "))
+    print("The number entered is" ,number)
+except:
+    print("Please enter number only")
